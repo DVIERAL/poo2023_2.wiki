@@ -1,0 +1,3 @@
+# Introdução
+No mundo fitnesse e de meios atléticos uma parte importante da rotina é a dieta, porém muitas vezes isso pode ser um desafio, controlar as calorias ao longo do dia pode ser muito, complicado uma vez que um alimento saudável pode conter uma alta quantidade de calorias. Com a rotina movimentada do mundo moderno cheia de afazeres, fazer um planejamento de consumo calórico pode demandar tempo calculo e conhecimento que dificultam o processo.
+Um aplicativo para fazer o planejamento e lançamentos de consumo. 
